@@ -1,0 +1,58 @@
+{
+ "actualizado": "2026-11-29",
+ "nota": "Solo marcas que han autorizado por escrito el uso de su logotipo para identificar sus estaciones en GasolCitys.",
+ "marcas": {
+  "fastfuel": [
+   "fastfuel.png",
+   "full"
+  ],
+  "easygas": [
+   "easygas.png",
+   "full"
+  ],
+  "petrolowcost": [
+   "petrolowcost.png",
+   "pad"
+  ],
+  "agla": [
+   "agla.png",
+   "wide"
+  ],
+  "petroprix": [
+   "petroprix.png",
+   "full"
+  ],
+  "justfuel": [
+   "justfuel.png",
+   "pad"
+  ],
+  "siscarburantes": [
+   "siscarburantes.png",
+   "pad"
+  ],
+  "aliaraenergia": [
+   "aliara.png",
+   "pad"
+  ],
+  "inpealsa": [
+   "inpealsa.png",
+   "wide"
+  ],
+  "evolution": [
+   "evolution.png",
+   "wide full"
+  ],
+  "farruco": [
+   "farruco.png",
+   "pad"
+  ],
+  "esclatoil": [
+   "esclatoil.png",
+   "wide full"
+  ],
+  "bp": [
+   "bp.png",
+   "pad"
+  ]
+ }
+}

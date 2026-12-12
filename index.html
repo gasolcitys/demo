@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<!-- GasolCitys · © 2026 Beatriz Gilmore y Carlos Nieto. Todos los derechos reservados. -->
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<title>GasolCitys · Gasolineras de España</title>
+<meta name="description" content="Precios oficiales de todas las gasolineras de la provincia de Ávila, actualizados cada 30 minutos: mapa, ranking y previsión.">
+<meta name="theme-color" content="#1c4f9c">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="GasolCitys">
+<meta name="author" content="GasolCitys">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/icon-180.png">
+<link rel="stylesheet" href="vendor/leaflet.css">
+<link rel="stylesheet" href="styles.938ccb2f81.css">
+<link rel="stylesheet" href="rediseno.a48126c49d.css">
+</head>
+<body>
+<div id="app">
+  <div id="demobar"></div>
+  <header id="hdr"></header>
+  <main id="main">
+    <div id="mapWrap">
+      <div id="mapTop" class="maptop"></div>
+      <div class="mapbox">
+        <div id="map"></div>
+        <div class="legend">
+          <span><i style="background:#9ae6a4;border-color:#2e9e44"></i>Más baratas</span>
+          <span><i style="background:#ffe27a;border-color:#c9a200"></i>Precio medio</span>
+          <span><i style="background:#ff6b70;border-color:#c81e25"></i>Más caras</span>
+        </div>
+      </div>
+      <div id="mapInfo"></div>
+    </div>
+    <div id="view"></div>
+  </main>
+  <nav id="tabs"></nav>
+  <div id="banner"></div>
+  <div id="sheet"></div>
+  <div id="modal"></div>
+  <div id="toast"></div>
+  <div id="gate"></div>
+</div>
+<noscript>GasolCitys necesita JavaScript.</noscript>
+<script src="vendor/leaflet.js"></script>
+<script src="config.js"></script>
+<script src="app.3e167eed5b.js"></script>
+<script>if(!window.Capacitor && 'serviceWorker' in navigator && location.protocol==='https:'){addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}));}</script>
+<script src="r-comun.js" defer></script>
+<script src="r-mapa.js" defer></script>
+<script src="r-pantallas.js" defer></script>
+<script src="r-prevision.js" defer></script>
+<script src="r-ranking.js" defer></script>
+</body>
+</html>

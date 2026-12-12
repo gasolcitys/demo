@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Descargar GasolCitys</title>
+<meta name="description" content="Descarga GasolCitys en App Store o Google Play.">
+<meta name="theme-color" content="#1c4f9c">
+<link rel="icon" href="icons/icon-192.png">
+<script>
+// Destino del QR impreso: envía a cada móvil a su tienda. Esta dirección (/app) no debe cambiar.
+(function () {
+  var IOS = 'https://apps.apple.com/es/app/id6823373113';
+  var ANDROID = 'https://play.google.com/store/apps/details?id=com.gasolcity.app';
+  var ua = navigator.userAgent || '';
+  // El iPad moderno se identifica como un Mac, pero tiene pantalla táctil.
+  var esIOS = /iPhone|iPad|iPod/i.test(ua) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+  var destino = esIOS ? IOS : /Android/i.test(ua) ? ANDROID : null;
+  if (destino) location.replace(destino);
+})();
+</script>
+<style>
+body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;background:#1c4f9c;color:#fff;font:16px/1.5 Georgia,serif;text-align:center}
+main{width:100%;max-width:360px;padding:32px 20px;box-sizing:border-box}
+img{width:96px;height:96px;border-radius:22px}
+h1{font-size:26px;margin:16px 0 6px}
+p{margin:0 0 24px;opacity:.85}
+a{display:block;margin:12px 0;padding:15px 16px;border-radius:10px;background:#ffd23f;color:#10233f;font-weight:bold;text-decoration:none}
+</style>
+</head>
+<body>
+<main>
+  <img src="icons/icon-192.png" alt="">
+  <h1>Descarga GasolCitys</h1>
+  <p>Elige la tienda de tu móvil</p>
+  <a href="https://apps.apple.com/es/app/id6823373113">App Store · iPhone y iPad</a>
+  <a href="https://play.google.com/store/apps/details?id=com.gasolcity.app">Google Play · Android</a>
+</main>
+</body>
+</html>

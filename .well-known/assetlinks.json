@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "app.netlify.gasolcityavila.twa",
+        "sha256_cert_fingerprints": ["2B:48:87:DB:9B:09:BA:11:B9:19:23:72:39:0B:B5:06:1A:A1:7F:9E:29:63:DE:4A:F3:52:07:F7:03:95:C3:2F"]
+      }
+    }]
